@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="anime.css">
+</head>
+
+<body class="bg-[#0b0f14] text-[#cdd6f4] font-mono">
+
+    <!-- NAVBAR -->
+    <nav class="norm-in-up border-b border-cyan-500/20 bg-[#0b0f14]/90 backdrop-blur sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto flex items-center justify-between p-4">
+
+            <div class="text-cyan-400 font-bold text-lg">
+                CSS Lab
+            </div>
+
+            <button id="menuBtn" class="lg:hidden text-cyan-400 text-xl">
+                ☰
+            </button>
+
+            <div id="menu" class="hidden lg:flex gap-8 text-sm">
+                <a href="welcome.html" class="hover:text-cyan-400 transition">Beranda</a>
+                <a href="soal.html" class="hover:text-cyan-400 transition">Soal</a>
+                <a href="jawaban.html" class="hover:text-cyan-400 transition">Jawaban</a>
+            </div>
+        </div>
+
+        <!-- MOBILE MENU -->
+        <div id="mobileMenu" class="hidden lg:hidden px-4 pb-4 space-y-2 text-sm">
+            <a href="welcome.html" class="block hover:text-cyan-400">Beranda</a>
+            <a href="soal.html" class="block hover:text-cyan-400">Soal</a>
+            <a href="jawaban.html" class="block hover:text-cyan-400">Jawaban</a>
+        </div>
+    </nav>
+
+
+    <!-- HERO -->
+    <section class="bounce-in-up max-w-6xl mx-auto px-6 py-16 text-center">
+        <h1 class="text-4xl font-bold text-cyan-400 mb-4">
+            Latihan CSS Interactive
+        </h1>
+        <p class="opacity-70 max-w-xl mx-auto">
+            Halaman latihan untuk menguji pemahaman CSS serta membandingkan jawaban dengan solusi yang benar.
+        </p>
+    </section>
+
+
+    <!-- NAVIGATION CARDS -->
+    <section class="max-w-5xl mx-auto px-6 pb-16 grid md:grid-cols-2 gap-8">
+
+        <!-- SOAL -->
+        <a href="soal.html" id="soal"
+            class="opacity-0 transition-all duration-700 delay-300 group bg-[#111927] border border-cyan-500/30 rounded-xl p-8 hover:border-cyan-400 transition shadow-[0_0_25px_rgba(0,212,255,0.15)]">
+
+            <h2 class="text-xl text-cyan-400 mb-2">Mulai Mengerjakan</h2>
+            <p class="opacity-70 text-sm mb-4">
+                Buka halaman soal dan isi jawaban yang tersedia.
+            </p>
+
+            <div class="text-cyan-300 text-sm group-hover:translate-x-1 transition">
+                → Buka Soal
+            </div>
+        </a>
+
+
+        <!-- JAWABAN -->
+        <a href="jawaban.html" id="jawaban"
+            class="opacity-0 transition-all duration-700 delay-300 group bg-[#111927] border border-cyan-500/30 rounded-xl p-8 hover:border-cyan-400 transition shadow-[0_0_25px_rgba(0,212,255,0.15)]">
+
+            <h2 class="text-xl text-cyan-400 mb-2">Lihat Jawaban</h2>
+            <p class="opacity-70 text-sm mb-4">
+                Lihat jawaban yang benar.
+            </p>
+
+            <div class="text-cyan-300 text-sm group-hover:translate-x-1 transition">
+                → Lihat Jawaban
+            </div>
+        </a>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

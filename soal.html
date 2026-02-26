@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Latihan Soal CSS</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="anime.css">
+</head>
+
+<body class="bg-[#0b0f14] min-h-screen text-[#cdd6f4] font-mono">
+
+    <!-- NAVBAR -->
+    <nav class="norm-in-up border-b border-cyan-500/20 bg-[#0b0f14]/90 backdrop-blur sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto flex items-center justify-between p-4">
+
+            <div class="text-cyan-400 font-bold text-lg">
+                CSS Lab
+            </div>
+
+            <button id="menuBtn" class="lg:hidden text-cyan-400 text-xl">
+                ☰
+            </button>
+
+            <div id="menu" class="hidden lg:flex gap-8 text-sm">
+                <a href="welcome.html" class="hover:text-cyan-400 transition">Beranda</a>
+                <a href="soal.html" class="hover:text-cyan-400 transition">Soal</a>
+                <a href="jawaban.html" class="hover:text-cyan-400 transition">Jawaban</a>
+            </div>
+        </div>
+
+        <!-- MOBILE MENU -->
+        <div id="mobileMenu" class="hidden lg:hidden px-4 pb-4 space-y-2 text-sm">
+            <a href="welcome.html" class="block hover:text-cyan-400">Beranda</a>
+            <a href="soal.html" class="block hover:text-cyan-400">Soal</a>
+            <a href="jawaban.html" class="block hover:text-cyan-400">Jawaban</a>
+        </div>
+    </nav>
+
+    <div class="grid lg:grid-cols-2 py-9 gap-8 max-w-7xl mx-auto">
+
+        <!-- SOAL -->
+        <div id="soal"
+            class="opacity-0 transition-all duration-700 delay-200 bg-[#111927] border border-cyan-500/30 rounded-xl shadow-[0_0_25px_rgba(0,212,255,0.15)] p-8">
+            <h1 class="text-2xl font-bold mb-6 text-center text-cyan-400">Soal CSS</h1>
+            <ol class="space-y-6 list-decimal pl-6 text-base">
+                <li>Apakah kepanjangan CSS?</li>
+                <li>Jelaskan <b>3 cara penulisan CSS</b></li>
+                <li>
+                    Tuliskan script CSS untuk tampilan berikut:
+                    <div class="mt-3 p-4 border border-cyan-500/40 rounded text-xs text-cyan-300">
+                        (Gambar akan disertakan nanti)
+                    </div>
+                </li>
+            </ol>
+        </div>
+
+        <!-- JAWABAN USER -->
+        <div id="jawaban"
+            class="opacity-0 transition-all duration-700 delay-200 bg-[#111927] border border-cyan-500/30 rounded-xl shadow-[0_0_25px_rgba(0,212,255,0.15)] p-8">
+            <h1 class="text-2xl font-bold mb-6 text-center text-cyan-400">Jawaban Kamu</h1>
+            <div class="space-y-6 text-base">
+                <div>
+                    <p class="font-semibold text-cyan-300">1. Jawaban :</p>
+                    <div contenteditable
+                        class="mt-2 p-3 rounded bg-[#0b0f14] border border-cyan-500/30 outline-none min-h-[50px]"></div>
+                </div>
+                <div>
+                    <p class="font-semibold text-cyan-300">2. Jawaban :</p>
+                    <div contenteditable
+                        class="mt-2 p-3 rounded bg-[#0b0f14] border border-cyan-500/30 outline-none min-h-[70px]"></div>
+                </div>
+                <div>
+                    <p class="font-semibold text-cyan-300">3. Kode CSS :</p>
+                    <textarea
+                        class="mt-2 w-full h-40 p-4 rounded bg-black text-cyan-300 border border-cyan-500/40 outline-none resize-none"
+                        placeholder="Tempel kode CSS kamu di sini..."></textarea>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

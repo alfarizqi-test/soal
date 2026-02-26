@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jawaban Soal CSS</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="anime.css">
+</head>
+
+<body class="bg-[#0b0f14] min-h-screen text-[#cdd6f4] font-mono">
+
+    <!-- NAVBAR -->
+    <nav class="norm-in-up border-b border-cyan-500/20 bg-[#0b0f14]/90 backdrop-blur sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto flex items-center justify-between p-4">
+
+            <div class="text-cyan-400 font-bold text-lg">
+                CSS Lab
+            </div>
+
+            <button id="menuBtn" class="lg:hidden text-cyan-400 text-xl">
+                ☰
+            </button>
+
+            <div id="menu" class="hidden lg:flex gap-8 text-sm">
+                <a href="welcome.html" class="hover:text-cyan-400 transition">Beranda</a>
+                <a href="soal.html" class="hover:text-cyan-400 transition">Soal</a>
+                <a href="jawaban.html" class="hover:text-cyan-400 transition">Jawaban</a>
+            </div>
+        </div>
+
+        <!-- MOBILE MENU -->
+        <div id="mobileMenu" class="hidden lg:hidden px-4 pb-4 space-y-2 text-sm">
+            <a href="welcome.html" class="block hover:text-cyan-400">Beranda</a>
+            <a href="soal.html" class="block hover:text-cyan-400">Soal</a>
+            <a href="jawaban.html" class="block hover:text-cyan-400">Jawaban</a>
+        </div>
+    </nav>
+
+    <div class="grid lg:grid-cols-1 py-9 gap-8 max-w-7xl mx-auto">
+        <!-- JAWABAN BENAR -->
+        <div id="benar"
+            class="opacity-0 transition-all duration-700 delay-300 bg-[#111927] border border-cyan-500/30 rounded-xl shadow-[0_0_25px_rgba(0,212,255,0.15)] p-8">
+            <h1 class="text-2xl font-bold mb-6 text-center text-cyan-400">Jawaban Benar</h1>
+
+            <div class="space-y-6 text-base">
+                <div>
+                    <p class="font-semibold text-cyan-300">1. Apakah kepanjangan CSS?</p>
+                    <p class="mt-2">CSS adalah <b>Cascading Style Sheets</b>.</p>
+                </div>
+
+                <div>
+                    <p class="font-semibold text-cyan-300">2. </p>
+                    <ul class="list-disc pl-6 mt-2 space-y-1 text-sm">
+                        <li>Inline CSS → langsung pada tag HTML.</li>
+                        <li>Internal CSS → di dalam tag &lt;style&gt;.</li>
+                        <li>External CSS → file .css terpisah.</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <p class="font-semibold text-cyan-300">3. Contoh struktur CSS</p>
+                    <pre
+                        class="mt-2 p-4 rounded bg-black text-cyan-300 text-xs overflow-auto border border-cyan-500/40">.container{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.box{
+  padding:20px;
+  border-radius:10px;
+  background:#1793d1;
+  color:white;
+}</pre>
+                    <p class="text-xs opacity-60 mt-2">(Nanti disesuaikan dengan gambar soal)</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
