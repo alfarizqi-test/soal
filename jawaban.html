@@ -60,25 +60,47 @@
                 </div>
 
                 <div>
-                    <p class="font-semibold text-cyan-300">3. Contoh struktur CSS</p>
-                    <pre
-                        class="mt-2 p-4 rounded bg-black text-cyan-300 text-xs overflow-auto border border-cyan-500/40">.container{
-  display:flex;
-  justify-content:center;
-  align-items:center;
+                    <p class="font-semibold text-cyan-300">3. Penulisan kode CSS dan HTML sesuai tampilan</p>
+                    <p class="font-semibold text-cyan-300 mt-2">Kode CSS :</p>
+                    <pre class="mt-2 p-4 rounded bg-black text-cyan-300 text-xs overflow-auto border border-cyan-500/40">
+.box-solid{
+    padding: 10px;
+    border: 3px solid #00d2ff;
+    text-align: center;
+    margin-bottom: 8px;
 }
 
-.box{
-  padding:20px;
-  border-radius:10px;
-  background:#1793d1;
-  color:white;
+.box-dashed{
+    padding: 10px;
+    border: 2px dashed #f472b6;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.box-dotted{
+    padding: 10px;
+    border: 2px dotted #1793d1;
+    text-align: center;
 }</pre>
-                    <p class="text-xs opacity-60 mt-2">(Nanti disesuaikan dengan gambar soal)</p>
+                    <p class="font-semibold text-cyan-300 mt-2">Kode HTML :</p>
+                    <pre class="mt-2 p-4 rounded bg-black text-cyan-300 text-xs overflow-auto border border-cyan-500/40">
+&lt;div class="box-solid"&gt;KELAS XI TKJ 3&lt;/div&gt;
+&lt;div class="box-dashed"&gt;TA 2025/2026&lt;/div&gt;
+&lt;div class="box-dotted"&gt;SEMESTER 2&lt;/div&gt;
+</pre>
                 </div>
             </div>
         </div>
 
+    </div>
+
+    <div class="grid lg:grid-cols-2 py-9 gap-8 max-w-7xl mx-auto">
+        <a href="soal.html"
+            class="norm-in-down p-4 transition-all duration-300 bg-cyan-400 text-center text-[#111927] hover:text-cyan-400 hover:bg-[#111927] border border-cyan-500/30 rounded-xl shadow-[0_0_25px_rgba(0,212,255,0.15)]">Lihat
+            Kembali ke Soal</a>
+        <a href="welcome.html"
+            class="norm-in-down p-4 transition-all duration-300 bg-cyan-400 text-center text-[#111927] hover:text-cyan-400 hover:bg-[#111927] border border-cyan-500/30 rounded-xl shadow-[0_0_25px_rgba(0,212,255,0.15)]">Lihat
+            Kembali ke Beranda</a>
     </div>
 
     <script src="script.js"></script>
